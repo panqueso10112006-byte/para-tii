@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <div class="heart-icon">❤️</div>
+    <h1>Para mi niña chititita que tanto amo</h1>
+    <p class="message">
+      Cada momento a tu lado es único. Gracias por iluminar mi vida y acompañarme siempre.
+    </p>
+    
+    <!-- Galería deslizante con TUS fotos -->
+    <div class="carousel-container">
+      <div class="carousel-slide">
+        <!-- Reemplaza los nombres de archivo aquí si es necesario -->
+        <img src="foto1.png" alt="mi hermosa futura esposa" class="carousel-img active">
+        <img src="foto2.png" alt="mi inteligente asintomatica" class="carousel-img">
+        <img src="foto3.png" alt="Nosotros en el bote nommmm" class="carousel-img">
+      </div>
+
+      <!-- Botones de navegación -->
+      <button class="prev-btn" id="prevBtn">&#10094;</button>
+      <button class="next-btn" id="nextBtn">&#10095;</button>
+
+      <!-- Indicadores inferiores -->
+      <div class="dots-container">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+
+    <button id="loveBtn">Haz clic aquí</button>
+    <p id="extraMessage" class="hidden">¡Eres el amor de mi vida! ✨</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
